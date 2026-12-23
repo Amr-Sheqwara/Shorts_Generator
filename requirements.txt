@@ -1,0 +1,7 @@
+edge-tts
+mutagen
+pillow
+google-genai
+kokoro-onnx
+soundfile
+faster-whisper

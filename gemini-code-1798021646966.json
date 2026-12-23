@@ -1,0 +1,14 @@
+{
+  "episode_id": "ep01_sneezing_teleports",
+  "title": "In This World, Sneezing Teleports You",
+  "lines": [
+    {
+      "speaker": "NOOB",
+      "emotion": "worried",
+      "text": "In this world, sneezing teleports you somewhere random.",
+      "pause_after": 0.15,
+      "sfx": "teleport_whoosh.wav",
+      "zoom": "snap"
+    }
+  ]
+}

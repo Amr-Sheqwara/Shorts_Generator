@@ -1,0 +1,73 @@
+{
+  "episode_id": "ep01_sneezing_teleports",
+  "title": "In This World, Sneezing Teleports You",
+  "lines": [
+    {
+      "speaker": "NOOB",
+      "emotion": "worried",
+      "text": "In this world, sneezing teleports you somewhere random.",
+      "pause_after": 0.15,
+      "sfx": "teleport_whoosh.wav",
+      "zoom": "snap"
+    },
+    {
+      "speaker": "PROF",
+      "emotion": "calm",
+      "text": "Just hold it in. We have a silent math quiz right now.",
+      "pause_after": 0.15,
+      "sfx": null,
+      "zoom": "slow_in"
+    },
+    {
+      "speaker": "NOOB",
+      "emotion": "shocked",
+      "image_override": "assets/scenes/noob_shocked_roof.png",
+      "text": "Achoo! Wait, why am I on the school roof?!",
+      "pause_after": 0.15,
+      "sfx": "teleport_whoosh.wav",
+      "zoom": "snap"
+    },
+    {
+      "speaker": "PROF",
+      "emotion": "confused",
+      "text": "Bro, how did you even clip through the ceiling?",
+      "pause_after": 0.15,
+      "sfx": "pop.wav",
+      "zoom": "slow_in"
+    },
+    {
+      "speaker": "NOOB",
+      "emotion": "excited",
+      "image_override": "assets/scenes/noob_excited_pizza.png",
+      "text": "Achoo! Ooh, now I am inside a giant pepperoni pizza!",
+      "pause_after": 0.15,
+      "sfx": "teleport_whoosh.wav",
+      "zoom": "snap"
+    },
+    {
+      "speaker": "PROF",
+      "emotion": "facepalm",
+      "text": "Do NOT sneeze again! The teacher is looking right at us!",
+      "pause_after": 0.15,
+      "sfx": null,
+      "zoom": "slow_in"
+    },
+    {
+      "speaker": "NOOB",
+      "emotion": "shocked",
+      "image_override": "assets/scenes/noob_shocked_desk.png",
+      "text": "Achoo! Oops... I landed on the teacher's desk with extra cheese.",
+      "pause_after": 0.15,
+      "sfx": "pop.wav",
+      "zoom": "snap"
+    },
+    {
+      "speaker": "PROF",
+      "emotion": "facepalm",
+      "text": "Pepperoni on a math quiz? Yeah, you are definitely getting an A-plus.",
+      "pause_after": 0.15,
+      "sfx": "pop.wav",
+      "zoom": "slow_in"
+    }
+  ]
+}

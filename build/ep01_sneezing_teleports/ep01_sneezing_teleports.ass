@@ -1,0 +1,58 @@
+[Script Info]
+Title: AI Shorts Studio Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: NOOB,Arial Black,86,&H0000FFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,2,40,40,520,1
+Style: PROF,Arial Black,86,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,2,40,40,520,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.43,NOOB,,0,0,0,,IN THIS
+Dialogue: 0,0:00:00.44,0:00:01.25,NOOB,,0,0,0,,WORLD SNEEZING
+Dialogue: 0,0:00:01.26,0:00:01.90,NOOB,,0,0,0,,TELEPORTS YOU
+Dialogue: 0,0:00:01.91,0:00:02.67,NOOB,,0,0,0,,SOMEWHERE RANDOM
+Dialogue: 0,0:00:03.25,0:00:03.74,PROF,,0,0,0,,JUST HOLD
+Dialogue: 0,0:00:03.76,0:00:04.10,PROF,,0,0,0,,IT IN
+Dialogue: 0,0:00:04.47,0:00:04.76,PROF,,0,0,0,,WE HAVE
+Dialogue: 0,0:00:04.78,0:00:05.29,PROF,,0,0,0,,A SILENT
+Dialogue: 0,0:00:05.30,0:00:05.78,PROF,,0,0,0,,MATH QUIZ
+Dialogue: 0,0:00:05.80,0:00:06.31,PROF,,0,0,0,,RIGHT NOW
+Dialogue: 0,0:00:06.92,0:00:08.03,NOOB,,0,0,0,,ACHOO WAIT
+Dialogue: 0,0:00:08.08,0:00:08.28,NOOB,,0,0,0,,WHY AM
+Dialogue: 0,0:00:08.29,0:00:08.46,NOOB,,0,0,0,,I ON
+Dialogue: 0,0:00:08.47,0:00:08.79,NOOB,,0,0,0,,THE SCHOOL
+Dialogue: 0,0:00:08.80,0:00:09.07,NOOB,,0,0,0,,ROOF
+Dialogue: 0,0:00:09.67,0:00:10.58,PROF,,0,0,0,,BRO HOW
+Dialogue: 0,0:00:10.60,0:00:10.83,PROF,,0,0,0,,DID YOU
+Dialogue: 0,0:00:10.84,0:00:11.34,PROF,,0,0,0,,EVEN CLIP
+Dialogue: 0,0:00:11.35,0:00:11.55,PROF,,0,0,0,,THROUGH THE
+Dialogue: 0,0:00:11.57,0:00:12.00,PROF,,0,0,0,,CEILING
+Dialogue: 0,0:00:12.62,0:00:13.67,NOOB,,0,0,0,,ACHOO OOH
+Dialogue: 0,0:00:13.76,0:00:13.98,NOOB,,0,0,0,,NOW I
+Dialogue: 0,0:00:13.99,0:00:14.44,NOOB,,0,0,0,,AM INSIDE
+Dialogue: 0,0:00:14.45,0:00:14.86,NOOB,,0,0,0,,A GIANT
+Dialogue: 0,0:00:14.87,0:00:15.77,NOOB,,0,0,0,,PEPPERONI PIZZA
+Dialogue: 0,0:00:16.35,0:00:16.71,PROF,,0,0,0,,DO NOT
+Dialogue: 0,0:00:16.72,0:00:17.42,PROF,,0,0,0,,SNEEZE AGAIN
+Dialogue: 0,0:00:17.79,0:00:18.39,PROF,,0,0,0,,THE TEACHER
+Dialogue: 0,0:00:18.40,0:00:18.88,PROF,,0,0,0,,IS LOOKING
+Dialogue: 0,0:00:18.89,0:00:19.18,PROF,,0,0,0,,RIGHT AT
+Dialogue: 0,0:00:19.19,0:00:19.51,PROF,,0,0,0,,US
+Dialogue: 0,0:00:20.12,0:00:21.29,NOOB,,0,0,0,,ACHOO OOPS
+Dialogue: 0,0:00:21.87,0:00:22.37,NOOB,,0,0,0,,I LANDED
+Dialogue: 0,0:00:22.38,0:00:22.54,NOOB,,0,0,0,,ON THE
+Dialogue: 0,0:00:22.55,0:00:23.22,NOOB,,0,0,0,,TEACHER'S DESK
+Dialogue: 0,0:00:23.23,0:00:23.72,NOOB,,0,0,0,,WITH EXTRA
+Dialogue: 0,0:00:23.73,0:00:24.15,NOOB,,0,0,0,,CHEESE
+Dialogue: 0,0:00:24.74,0:00:25.39,PROF,,0,0,0,,PEPPERONI ON
+Dialogue: 0,0:00:25.40,0:00:25.69,PROF,,0,0,0,,A MATH
+Dialogue: 0,0:00:25.71,0:00:26.75,PROF,,0,0,0,,QUIZ YEAH
+Dialogue: 0,0:00:27.14,0:00:27.32,PROF,,0,0,0,,YOU ARE
+Dialogue: 0,0:00:27.33,0:00:28.13,PROF,,0,0,0,,DEFINITELY GETTING
+Dialogue: 0,0:00:28.14,0:00:28.85,PROF,,0,0,0,,AN A-PLUS

@@ -1,0 +1,8 @@
+file 'C:/Users/Amr Sheqwara/Desktop/Shorts_Generator/build/ep01_sneezing_teleports/seg_000.mp4'
+file 'C:/Users/Amr Sheqwara/Desktop/Shorts_Generator/build/ep01_sneezing_teleports/seg_001.mp4'
+file 'C:/Users/Amr Sheqwara/Desktop/Shorts_Generator/build/ep01_sneezing_teleports/seg_002.mp4'
+file 'C:/Users/Amr Sheqwara/Desktop/Shorts_Generator/build/ep01_sneezing_teleports/seg_003.mp4'
+file 'C:/Users/Amr Sheqwara/Desktop/Shorts_Generator/build/ep01_sneezing_teleports/seg_004.mp4'
+file 'C:/Users/Amr Sheqwara/Desktop/Shorts_Generator/build/ep01_sneezing_teleports/seg_005.mp4'
+file 'C:/Users/Amr Sheqwara/Desktop/Shorts_Generator/build/ep01_sneezing_teleports/seg_006.mp4'
+file 'C:/Users/Amr Sheqwara/Desktop/Shorts_Generator/build/ep01_sneezing_teleports/seg_007.mp4'
